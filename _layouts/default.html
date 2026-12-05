@@ -38,10 +38,27 @@
 
 <main>{{ content }}</main>
 
-<footer class="site-footer"><div class="container footer-inner">
-  <div>© <span id="year"></span> Eastern Bluegrass Reviews</div>
-  <div>Cars · Trucks · Powersports · Equipment · Boats · Trailers</div>
-</div></footer>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <div>© <span id="year"></span> Eastern Bluegrass Reviews</div>
+      <div>Cars · Trucks · Powersports · Equipment · Boats · Trailers</div>
+    </div>
+    <nav class="footer-nav" aria-label="About this site">
+      <a href="{{ '/about.html' | relative_url }}">About</a>
+      <a href="{{ '/articles/how-we-review-vehicles.html' | relative_url }}">How We Review</a>
+      <a href="{{ '/articles/what-matters-in-a-first-look.html' | relative_url }}">What Matters in a First Look</a>
+    </nav>
+    <!-- Social profiles: uncomment this nav and add real profile URLs when accounts are public.
+    <nav class="footer-social" aria-label="Social media">
+      <a href="FACEBOOK_URL">Facebook</a>
+      <a href="INSTAGRAM_URL">Instagram</a>
+      <a href="YOUTUBE_URL">YouTube</a>
+      <a href="X_URL">X</a>
+    </nav>
+    -->
+  </div>
+</footer>
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script>
   if (window.netlifyIdentity) {

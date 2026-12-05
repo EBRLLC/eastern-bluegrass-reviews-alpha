@@ -36,7 +36,6 @@ feed:
 
 exclude:
   - README.md
-  - README-PUBLISHING.md
   - Gemfile
   - Gemfile.lock
   - netlify.toml
